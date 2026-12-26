@@ -1,0 +1,346 @@
+{
+  "list": [
+    {
+      "file": "core.py",
+      "line": 927,
+      "function": "_parseNoCache",
+      "calls": 2620,
+      "self_ms": 4.1172
+    },
+    {
+      "file": "results.py",
+      "line": 169,
+      "function": "__new__",
+      "calls": 2590,
+      "self_ms": 1.4573
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'match' of 're.Pattern' objects>",
+      "calls": 640,
+      "self_ms": 1.3569
+    },
+    {
+      "file": "core.py",
+      "line": 3886,
+      "function": "<genexpr>",
+      "calls": 4230,
+      "self_ms": 1.3244
+    },
+    {
+      "file": "core.py",
+      "line": 3850,
+      "function": "parseImpl",
+      "calls": 640,
+      "self_ms": 0.876
+    },
+    {
+      "file": "core.py",
+      "line": 4657,
+      "function": "parseImpl",
+      "calls": 660,
+      "self_ms": 0.7995
+    },
+    {
+      "file": "results.py",
+      "line": 193,
+      "function": "__init__",
+      "calls": 2590,
+      "self_ms": 0.7113
+    },
+    {
+      "file": "results.py",
+      "line": 548,
+      "function": "__iadd__",
+      "calls": 1270,
+      "self_ms": 0.6661
+    },
+    {
+      "file": "core.py",
+      "line": 908,
+      "function": "preParse",
+      "calls": 1320,
+      "self_ms": 0.4668
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.isinstance>",
+      "calls": 7230,
+      "self_ms": 0.4617
+    },
+    {
+      "file": "core.py",
+      "line": 3876,
+      "function": "<genexpr>",
+      "calls": 2900,
+      "self_ms": 0.3863
+    },
+    {
+      "file": "core.py",
+      "line": 5759,
+      "function": "parseImpl",
+      "calls": 10,
+      "self_ms": 0.3688
+    }
+  ],
+  "plain_block": [
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'match' of 're.Pattern' objects>",
+      "calls": 10,
+      "self_ms": 0.518
+    },
+    {
+      "file": "core.py",
+      "line": 927,
+      "function": "_parseNoCache",
+      "calls": 70,
+      "self_ms": 0.1236
+    },
+    {
+      "file": "core.py",
+      "line": 3876,
+      "function": "<genexpr>",
+      "calls": 50,
+      "self_ms": 0.0542
+    },
+    {
+      "file": "results.py",
+      "line": 169,
+      "function": "__new__",
+      "calls": 70,
+      "self_ms": 0.0469
+    },
+    {
+      "file": "core.py",
+      "line": 502,
+      "function": "__init__",
+      "calls": 30,
+      "self_ms": 0.0378
+    },
+    {
+      "file": "core.py",
+      "line": 1301,
+      "function": "parse_string",
+      "calls": 10,
+      "self_ms": 0.0341
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'expandtabs' of 'str' objects>",
+      "calls": 10,
+      "self_ms": 0.0321
+    },
+    {
+      "file": "core.py",
+      "line": 4657,
+      "function": "parseImpl",
+      "calls": 20,
+      "self_ms": 0.0283
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.isinstance>",
+      "calls": 330,
+      "self_ms": 0.0283
+    },
+    {
+      "file": "core.py",
+      "line": 3850,
+      "function": "parseImpl",
+      "calls": 10,
+      "self_ms": 0.0255
+    },
+    {
+      "file": "core.py",
+      "line": 4547,
+      "function": "__init__",
+      "calls": 10,
+      "self_ms": 0.0249
+    },
+    {
+      "file": "results.py",
+      "line": 193,
+      "function": "__init__",
+      "calls": 70,
+      "self_ms": 0.0192
+    }
+  ],
+  "message": [
+    {
+      "file": "core.py",
+      "line": 3886,
+      "function": "<genexpr>",
+      "calls": 47300,
+      "self_ms": 22.0187
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'join' of 'str' objects>",
+      "calls": 10,
+      "self_ms": 4.7543
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'match' of 're.Pattern' objects>",
+      "calls": 10,
+      "self_ms": 0.7348
+    },
+    {
+      "file": "core.py",
+      "line": 927,
+      "function": "_parseNoCache",
+      "calls": 70,
+      "self_ms": 0.2278
+    },
+    {
+      "file": "results.py",
+      "line": 169,
+      "function": "__new__",
+      "calls": 70,
+      "self_ms": 0.0846
+    },
+    {
+      "file": "core.py",
+      "line": 502,
+      "function": "__init__",
+      "calls": 30,
+      "self_ms": 0.0808
+    },
+    {
+      "file": "core.py",
+      "line": 3850,
+      "function": "parseImpl",
+      "calls": 10,
+      "self_ms": 0.0674
+    },
+    {
+      "file": "core.py",
+      "line": 1301,
+      "function": "parse_string",
+      "calls": 10,
+      "self_ms": 0.0627
+    },
+    {
+      "file": "core.py",
+      "line": 4657,
+      "function": "parseImpl",
+      "calls": 20,
+      "self_ms": 0.0587
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.isinstance>",
+      "calls": 330,
+      "self_ms": 0.0551
+    },
+    {
+      "file": "core.py",
+      "line": 4547,
+      "function": "__init__",
+      "calls": 10,
+      "self_ms": 0.0443
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'expandtabs' of 'str' objects>",
+      "calls": 10,
+      "self_ms": 0.0432
+    }
+  ],
+  "escaped": [
+    {
+      "file": "core.py",
+      "line": 927,
+      "function": "_parseNoCache",
+      "calls": 2620,
+      "self_ms": 5.7596
+    },
+    {
+      "file": "core.py",
+      "line": 3886,
+      "function": "<genexpr>",
+      "calls": 4480,
+      "self_ms": 2.1231
+    },
+    {
+      "file": "results.py",
+      "line": 169,
+      "function": "__new__",
+      "calls": 2590,
+      "self_ms": 1.9755
+    },
+    {
+      "file": "core.py",
+      "line": 3850,
+      "function": "parseImpl",
+      "calls": 640,
+      "self_ms": 1.2818
+    },
+    {
+      "file": "core.py",
+      "line": 4657,
+      "function": "parseImpl",
+      "calls": 660,
+      "self_ms": 1.0795
+    },
+    {
+      "file": "results.py",
+      "line": 548,
+      "function": "__iadd__",
+      "calls": 1270,
+      "self_ms": 0.9411
+    },
+    {
+      "file": "results.py",
+      "line": 193,
+      "function": "__init__",
+      "calls": 2590,
+      "self_ms": 0.9399
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'join' of 'str' objects>",
+      "calls": 640,
+      "self_ms": 0.7065
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.isinstance>",
+      "calls": 7230,
+      "self_ms": 0.637
+    },
+    {
+      "file": "core.py",
+      "line": 908,
+      "function": "preParse",
+      "calls": 1320,
+      "self_ms": 0.631
+    },
+    {
+      "file": "core.py",
+      "line": 5759,
+      "function": "parseImpl",
+      "calls": 10,
+      "self_ms": 0.5115
+    },
+    {
+      "file": "util.py",
+      "line": 513,
+      "function": "deprecate_argument",
+      "calls": 2610,
+      "self_ms": 0.4985
+    }
+  ]
+}
